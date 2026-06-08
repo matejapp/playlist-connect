@@ -1,3 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local deployment/tooling
+.vercel/
+.netlify/
+
+# Local QA and temporary screenshots
+qa-*.png
+tmp-*.png
+design-qa.md
+
 # Logs
 logs
 *.log
@@ -7,9 +28,10 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# TypeScript cache
+*.tsbuildinfo
+
+# Local-only files
 *.local
 
 # Editor directories and files
