@@ -96,7 +96,7 @@ const Navbar = ({ userEmail, onLogout, children }: NavbarProps) => {
             <div className="flex flex-col gap-4 px-5 py-4 md:flex-row md:items-center md:justify-between lg:px-8">
               <div className="flex items-center gap-3">
                 <CassetteTape size={26} weight="duotone" className="text-[#e0aa4c]" />
-                <span className="small-label text-[#f1ca83]">Cloud music library</span>
+                <span className="small-label text-[#f1ca83]">Music shelf library</span>
               </div>
 
               <div className="flex items-center justify-between gap-3">

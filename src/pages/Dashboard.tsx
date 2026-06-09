@@ -261,7 +261,7 @@ const Dashboard = () => {
               </div>
               <span className="status-chip status-chip-public">
                 <GlobeHemisphereWest size={15} weight="bold" />
-                Cloud ready
+                Shelf ready
               </span>
             </div>
 
@@ -308,10 +308,10 @@ const Dashboard = () => {
                 <MagnifyingGlass
                   size={18}
                   weight="bold"
-                  className="absolute left-3 top-1/2 -translate-y-1/2 text-[#7d6a50]"
+                  className="absolute left-1 top-1/2 -translate-y-1/2 text-[#7d6a50]"
                 />
                 <input
-                  className="ink-input pl-10"
+                  className="ink-input pl-9"
                   placeholder="Search playlists..."
                   value={search}
                   onChange={(event) => setSearch(event.target.value)}
